@@ -96,6 +96,49 @@ Vérifiez la version de PHP.
 Installez le package ci-dessous avec le serveur Web Apache pour prendre en charge PHP.
 > $ sudo apt install -y apache2 libapache2-mod-php8.0
 
+##Création d'un Virtual Host
+
+Créez le répertoire Web racine de votre_domaine comme suit.
+> $ sudo mkdir /var/www/your_domain
+
+Ensuite, attribuez la propriété du répertoire avec la variable d'environnement $ USER, qui doit référencer votre utilisateur système actuel.
+> $ sudo chown -R $USER:$USER /var/www/your_domain
+
+Ensuite, ouvrez un nouveau fichier de configuration dans le répertoire disponible sur les sites d’Apache à l’aide de votre éditeur de ligne de commande préféré.
+> $ sudo nano /etc/apache2/sites-available/your_domain.conf
+```
+<VirtualHost *:80>
+    ServerName your_domain
+    ServerAlias www.your_domain
+    ServerAdmin webmaster@localhost
+    DocumentRoot /var/www/your_domain
+    ErrorLog ${APACHE_LOG_DIR}/error.log
+    CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+```
+Avec cette configuration VirtualHost, nous demandons à Apache de servir votre_domaine en utilisant / var / www / votre_domaine comme répertoire racine Web. Si vous souhaitez tester Apache sans nom de domaine, vous pouvez supprimer ou commenter les options ServerName et ServerAlias en ajoutant un caractère # au début des lignes de chaque option.
+
+Activer l'hôte virtuel. 
+> $ sudo a2ensite your_domain
+
+Désactiver le site web installer par défaut par apache. 
+> $ sudo a2dissite 000-default
+
+Faire un config test afin d'être sur que il n'y aie aucune erreur. 
+> $ sudo apache2ctl configtest
+
+Finalement redémarrer apache. 
+> $ sudo systemctl reload apache2
+
+## Test 
+
+Test de la configuration de php. 
+> $ nano /var/www/your_domain/info.php
+```
+http://your_domain/info.php
+```
+Vous devriez tomber sur une page similaire. 
+https://assets.digitalocean.com/articles/lamp_debian10/phpinfo_debian10_lamp.png
 
 
 
