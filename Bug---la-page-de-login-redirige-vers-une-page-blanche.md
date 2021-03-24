@@ -4,9 +4,8 @@
 
 * Projet : Infoweb
 * Date   : 24-MAR-2021
-* Auteur : Nicolas Glasse
+* Auteur : Nicolas Glassey
 * Sujet  : La fonction de login (avec des paramètres correctes ou non) affiche une page blanche
-* Detail : -le log d'erreur de php ne mentionne rien
 
 ---
 
