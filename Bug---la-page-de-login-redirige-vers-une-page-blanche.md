@@ -38,11 +38,14 @@ Note : les commandes s'effectuent dans le répertoire de publication du site (/v
     sudo git checkout develop
 ```
 
-* Replacer le fichier utilisateur et relancer apache
+* Replacer le fichier utilisateurs
 
 ```bash
     sudo mv ../webelweiss.diduno.education_bak/Data/ ./Site_Web/
 ```
+
+---
+## Etape 02
 
 * Modifier la configuration de l'application web pour faciliter les prochaines publication
 
@@ -55,11 +58,16 @@ Note : ajouter le répertoire "Site_Web" au path existant
    ***
 ```
 
+---
+## Etape 03 - Test
+
 * Relancer Apache et tester
 
 ```bash
     sudo systemctl restart apache2
 ```
+
+## Etape 04 - nettoyer l'installation
 
 * Supprimer les anciens fichiers
 
