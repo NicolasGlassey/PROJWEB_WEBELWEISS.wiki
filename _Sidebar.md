@@ -7,6 +7,7 @@
 * [Nomenclature](https://github.com/NicolasGlassey/PROJWEB_WEBELWEISS/wiki/Nomenclature)
 ### Serveur
 * [Création d'un serveur WEB](https://github.com/NicolasGlassey/PROJWEB_WEBELWEISS/wiki/Cr%C3%A9ation-du-serveur-web)
+* [la-page-de-login-redirige-vers-une-page-blanche](https://github.com/NicolasGlassey/PROJWEB_WEBELWEISS/wiki/Bug---la-page-de-login-redirige-vers-une-page-blanche)
 ### Backend
 * [Login - Fonctionnement](https://github.com/NicolasGlassey/PROJWEB_WEBELWEISS/wiki/Code-Login-Backend)
 * [ImageGestion - Fonctionnement](https://github.com/NicolasGlassey/PROJWEB_WEBELWEISS/wiki/Code-Images-Backend)
