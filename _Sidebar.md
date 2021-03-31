@@ -13,3 +13,4 @@
 * [ImageGestion - Fonctionnement](https://github.com/NicolasGlassey/PROJWEB_WEBELWEISS/wiki/Code-Images-Backend)
 ### Frontend
 * [Login - Fonctionnement](https://github.com/NicolasGlassey/PROJWEB_WEBELWEISS/wiki/Code-Login-Frontend)
+* [ImageGestion - Fonctionnement](https://github.com/NicolasGlassey/PROJWEB_WEBELWEISS/wiki/ImageGestion---Frontend)
