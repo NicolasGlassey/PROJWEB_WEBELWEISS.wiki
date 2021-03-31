@@ -96,7 +96,7 @@ Vérifiez la version de PHP.
 Installez le package ci-dessous avec le serveur Web Apache pour prendre en charge PHP.
 > $ sudo apt install -y apache2 libapache2-mod-php8.0
 
-##Création d'un Virtual Host
+## Création d'un Virtual Host
 
 Créez le répertoire Web racine de votre_domaine comme suit.
 > $ sudo mkdir /var/www/your_domain
