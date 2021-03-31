@@ -1,8 +1,8 @@
 #  Introduction 
-Voici la page regroupent la nomenclature mis en place sur ce site. 
+Voici la page regroupent la nomenclature mis en place pour ce site. 
 
 ### Fichiers 
-Pour tous les fichier une nomenclature en **CamelCase** doit être mise en place. 
+Pour tous les fichiers une nomenclature en **CamelCase** doit être mise en place. 
 
 Ex. homePage.php
 
