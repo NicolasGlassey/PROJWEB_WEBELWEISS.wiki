@@ -130,6 +130,9 @@ Faire un config test afin d'être sur que il n'y aie aucune erreur.
 Finalement redémarrer apache. 
 > $ sudo systemctl reload apache2
 
+## Installation de git 
+> $ sudo apt-get install git
+
 ## Test 
 
 Test de la configuration de php. 
@@ -139,6 +142,24 @@ http://your_domain/info.php
 ```
 Vous devriez tomber sur une page similaire. 
 https://assets.digitalocean.com/articles/lamp_debian10/phpinfo_debian10_lamp.png
+
+## Clonage du projet et pull du site 
+1. se positionner dans le dossier 
+2. faire un git clone du projet 
+3. avec un sous dossier contenant le code vous devrez changer dans les paramètre apache le chemin de fichier
+> $ sudo nano /etc/apache2/sites-available/webelweiss.diduno.education.conf
+
+> changer en  DocumentRoot /var/www/your_domain/dossier
+4. Pour pull le site vous devez vous positionner dans le dossier et faire un git pull
+
+## Commandes utiles
+
+Pour trouver la configuration de apache: 
+> $ sudo nano /etc/apache2/sites-available/webelweiss.diduno.education.conf
+
+Trouver les erreurs apache : 
+> $ tail -f /var/log/apache2/error.log
+
 
 
 
