@@ -1,3 +1,6 @@
+### Lien utiles
+https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mariadb-php-lamp-stack-on-debian-10
+### Installation
 Pour installer MariaDB, Nous allons devoir nous connecter via ssh sur notre serveur.
 
 Une fois connecté, nous allons effectué la commande suivante :
