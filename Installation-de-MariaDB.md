@@ -17,4 +17,27 @@ ensuite nous allons entrer la commande suivante pour exécuter mariaDB :
 
  > sudo mariadb
 
-Nous entrons dans le prompt de mariadb où vous pouvez créer votre base de donnée, et voilà, l'installation est finie
+Nous entrons dans le prompt de mariadb où vous pouvez créer votre base de donnée, et voilà, l'installation est finie.
+
+Si vous avez un problème pour le mot de passe root, je vous redirige sur cette page : 
+https://www.dsfc.net/bdd/mysql/perte-mot-de-passe-root-mysql-mariadb/
+
+## DBConnector
+
+Nous allons maintenant créer l'utilisateur 'DBConnector', tout d'abord, il faut vous connecter avec le compte root de mariaDB. 
+
+Nous allons créer l'utilisateur via la commande suivante en remplaçant "Mot de passe" par le mot de passe que vous souhaitez : 
+
+ > CREATE USER DBConnector@'localhost' IDENTIFIED BY 'Mot de passe'
+
+Vous pourrez ensuite vous y connecter via : 
+
+ > sudo mariadb -u DBConnector -p
+
+En entrant votre mot de passe, maintenant nous allons devoir lui donner les privilège sur votre base de donnée.
+SI vous avez déjà votre base de données sur votre serveur, je vous invite à passer à la suite, sinon vous pouvez executer votre scripts sur votre serveur. Vous pouvez l'importer par le moyen de votre choix, je recommande FileZila. 
+
+
+
+
+
