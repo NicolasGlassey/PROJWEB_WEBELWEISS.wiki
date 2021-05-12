@@ -35,7 +35,11 @@ Vous pourrez ensuite vous y connecter via :
  > sudo mariadb -u DBConnector -p
 
 En entrant votre mot de passe, maintenant nous allons devoir lui donner les privilège sur votre base de donnée.
-SI vous avez déjà votre base de données sur votre serveur, je vous invite à passer à la suite, sinon vous pouvez executer votre scripts sur votre serveur. Vous pouvez l'importer par le moyen de votre choix, je recommande FileZila. 
+SI vous avez déjà votre base de données sur votre serveur, je vous invite à passer à la suite, sinon vous pouvez exécuter votre script sur votre serveur. Vous pouvez l'importer par le moyen de votre choix, je recommande FileZila. 
+
+Une fois votre script importé nous allons l'exécuter, nous allons dans le répértoire qui contient ce script : 
+
+ > 
 
 
 
