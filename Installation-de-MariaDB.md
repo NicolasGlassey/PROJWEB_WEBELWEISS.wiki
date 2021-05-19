@@ -42,6 +42,9 @@ Une fois votre script importé nous allons l'exécuter, nous allons dans le rép
  > 
 
 ## naviguer dans mariaDB
+Voir les information de mariadb 
+> sudo mariadb
+
 Se connecter sur mariadb 
 > do mariadb -u DBConnector -p
 
