@@ -51,6 +51,10 @@ Voir les databases existantes
 se connecter à une database 
 > use databaseNom;
 
+voir les tables 
+> show tables;
+
+
 
 
 
