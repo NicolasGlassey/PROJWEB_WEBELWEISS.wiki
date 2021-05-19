@@ -41,6 +41,16 @@ Une fois votre script importé nous allons l'exécuter, nous allons dans le rép
 
  > 
 
+## naviguer dans mariaDB
+Se connecter sur mariadb 
+> do mariadb -u DBConnector -p
+
+Voir les databases existantes 
+> SHOW DATABASES;
+
+se connecter à une database 
+> use databaseNom;
+
 
 
 
