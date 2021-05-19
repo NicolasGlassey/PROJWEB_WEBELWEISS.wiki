@@ -50,7 +50,8 @@ Voir les databases existantes
 
 Voir les privilèges existants
 > SHOW GRANTS;
-Remarque : Il est possible de faire un SOW GRANTS FOR '...'@'...' pour voir les privilèges d'autres personnes.
+
+_Remarque : Il est possible de faire un SOW GRANTS FOR '...'@'...' pour voir les privilèges d'autres personnes._
 
 Voir les moteurs de base de donnée existants
 > SHOW ENGINES;
