@@ -48,6 +48,13 @@ Se connecter sur mariadb
 Voir les databases existantes 
 > SHOW DATABASES;
 
+Voir les privilèges existants
+> SHOW GRANTS;
+Remarque : Il est possible de faire un SOW GRANTS FOR '...'@'...' pour voir les privilèges d'autres personnes.
+
+Voir les moteurs de base de donnée existants
+> SHOW ENGINES;
+
 se connecter à une database 
 > use databaseNom;
 
