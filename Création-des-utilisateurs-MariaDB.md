@@ -56,3 +56,4 @@ Cela devrait ressembler à ça :
 | GRANT SELECT, INSERT, UPDATE, DELETE ON `Webelweiss_CactusPic`.* TO `DBConnector`@`localhost`                      |
 +--------------------------------------------------------------------------------------------------------------------+
 ```
+Votre base de données est prête à être utiliser.
