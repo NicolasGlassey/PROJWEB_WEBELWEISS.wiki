@@ -48,4 +48,11 @@ Nous pouvons vérifier que les droits ont bien été donné via la commande suiv
 
 Cela devrait ressembler à ça : 
 
-
+```
++--------------------------------------------------------------------------------------------------------------------+
+| Grants for DBConnector@localhost                                                                                   |
++--------------------------------------------------------------------------------------------------------------------+
+| GRANT USAGE ON *.* TO `DBConnector`@`localhost` IDENTIFIED BY PASSWORD '*02ED4F3FD71373860FED0887C2478A1214923B8C' |
+| GRANT SELECT, INSERT, UPDATE, DELETE ON `Webelweiss_CactusPic`.* TO `DBConnector`@`localhost`                      |
++--------------------------------------------------------------------------------------------------------------------+
+```
