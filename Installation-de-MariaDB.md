@@ -35,7 +35,7 @@ Les droits devraient donc ressembler à ceci :
 
 > sudo ./mariadb_repo_setup \ --mariadb-server-version="mariadb-10.5"
 
-Pressez `Enter` après avoir entré la commande puis exécutez la commande suivante : 
+Pressez `Enter` après avoir entré la commande puis exécutez la commande suivante afin mettre à jour le système : 
 
 > sudo apt update
 
@@ -46,4 +46,70 @@ Pressez `Enter` après avoir entré la commande puis exécutez la commande suiva
 Répondez par **Y** à la question suivante puis attendez la fin de l'installation : 
 
 > Do you want to continue? [Y/n]
+
+Pour configurer MariaDB, nous allons utiliser la commande suivante : 
+
+> sudo  mysql_secure_installation
+
+Après avoir exécuter cette commande, on va vous posez plusieurs questions : 
+
+* > Enter current password for root (enter for none)
+
+Pressez simplement **Enter** pour indiquez qu'aucun mot de passe n'est configuré pour l'utilisateur **root** actuellement
+
+* > Switch to unix_socket authentication [Y/n]
+
+Répondre **Y** et presser **Enter**
+
+* > Change the root password? [Y/n]
+
+Répondre **N** et pressez **Enter**
+
+* > Remove anonymous users? [Y/N]
+
+Répondre Y et pressez **Enter**
+
+* > Disallow root login remotely? [Y/n]
+
+Répondre **Y** et pressez **Enter**
+
+* > Remove test database and access to it? [Y/n]
+
+Répondre **Y** et pressez **Enter**
+
+* > Reload privilege tables now? [Y/n]
+
+Répondre **Y** et pressez **Enter**
+
+La configuration de MariaDB est maintenant terminé et on peut créer un utilisateur administrateur autre que **root**
+
+## Création de l'utilisateur administrateur des bases de données
+
+Pour cause de problèmes de connexion externes (ex. phpMyAdmin), nous ne pouvons pas utiliser **root** pour administrer nos bases de données, nous allons donc créer un autre utilisateur admin. 
+
+1. Ouvrir le terminal MariaDB : 
+
+> sudo mysql
+
+Votre prompt devrait maintenant ressenbler à ça : 
+
+> MariaDB [(none)]>
+
+2. Maintenant nous allons exécuter une commande SQL qui va créer ce nouvel utilisateur **admin**, il vous faut modifier la commande en indiquant le mot de passe que vous souhaitez : 
+
+> GRANT ALL ON *.* TO 'admin'@'localhost' IDENTIFIED BY 'password' WITH GRANT OPTION;
+
+3. Ensuite on s'assure que les privilèges sont bien sauvegardé avec la commande suivant : 
+
+> FLUSH PRIVILEGES;
+
+## Tester si MariaDB fonctionne 
+
+Pour tester si MariaDB fonctionne, on utilise la commande suivante : 
+
+> sudo systemctl status mariadb
+
+Si MariaDB fonctionne correctement en exécutant la commande suivante, vous devriez obtenir quelque chose de similaire : 
+
+> 
 
