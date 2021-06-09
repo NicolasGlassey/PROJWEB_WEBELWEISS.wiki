@@ -111,5 +111,35 @@ Pour tester si MariaDB fonctionne, on utilise la commande suivante :
 
 Si MariaDB fonctionne correctement en exécutant la commande suivante, vous devriez obtenir quelque chose de similaire : 
 
-> 
+> ● mariadb.service - MariaDB 10.3.15 database server
+Loaded: loaded (/lib/systemd/system/mariadb.service; enabled; vendor preset:
+enabled)
+Active: active (running) since Fri 2019-07-12 20:35:29 UTC; 47min ago
+Docs: man:mysqld(8)
+https://mariadb.com/kb/en/library/systemd/
+Main PID: 2036 (mysqld)
+Status: "Taking your SQL requests now..."
+Tasks: 30 (limit: 2378)
+Memory: 76.1M
+CGroup: /system.slice/mariadb.service
+└─2036 /usr/sbin/mysqld
+Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: Phase 6/7: Checking
+and upgrading tables
+Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: Running 'mysqlcheck'
+with connection arguments: --socket='/var/run/mysqld/mysqld.sock' --
+host='localhost' --socket='/var/run/mysqld/mysqld.sock' --host='localhost' --
+socket='/var/run/mysqld/mysqld.sock'
+Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: # Connecting to
+localhost...
+Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: # Disconnecting from
+localhost...
+Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: Processing databases
+Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: information_schema
+Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: performance_schema
+Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: Phase 7/7: Running
+'FLUSH PRIVILEGES'
+Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: OK
+Jul 12 20:35:30 deb-mariadb1 /etc/mysql/debian-start[2132]: Triggering myisamrecover for all MyISAM tables and aria-recover for all Aria tables
+
+
 
