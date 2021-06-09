@@ -52,7 +52,7 @@ Cela devrait ressembler à ça :
 +--------------------------------------------------------------------------------------------------------------------+
 | Grants for DBConnector@localhost                                                                                   |
 +--------------------------------------------------------------------------------------------------------------------+
-| GRANT USAGE ON *.* TO `DBConnector`@`localhost` IDENTIFIED BY PASSWORD '*02ED4F3FD71373860FED0887C2478A1214923B8C' |
+| GRANT USAGE ON *.* TO `DBConnector`@`localhost` IDENTIFIED BY PASSWORD '*PasswordHash' |
 | GRANT SELECT, INSERT, UPDATE, DELETE ON `Webelweiss_CactusPic`.* TO `DBConnector`@`localhost`                      |
 +--------------------------------------------------------------------------------------------------------------------+
 ```
