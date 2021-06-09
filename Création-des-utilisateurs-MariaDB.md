@@ -42,3 +42,10 @@ Si vous voyez votre base de données, ici Webelweiss_CactusPic, c'est que votre 
 > GRANT SELECT, UPDATE, DELETE, INSERT ON NomDeBaseDeDonnées.* TO "utilisateur"@localhost;
 
 Bien sûr, vous pouvez lui mettre les droits que vous voulez, ici ,ceux donnés sont le minimum pour gérer une base de données depuis un site web. 
+Nous pouvons vérifier que les droits ont bien été donné via la commande suivante en remplaçant par le nom de votre utilisateur : 
+
+> SHOW GRANTS FOR nomUtilisateur
+
+Cela devrait ressembler à ça : 
+
+
