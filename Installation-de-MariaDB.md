@@ -141,5 +141,14 @@ Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: Phase 7/7: Running
 Jul 12 20:35:29 deb-mariadb1 /etc/mysql/debian-start[2074]: OK
 Jul 12 20:35:30 deb-mariadb1 /etc/mysql/debian-start[2132]: Triggering myisamrecover for all MyISAM tables and aria-recover for all Aria tables
 
+## intégration mariadb et php 
+
+En premier nous allons installer le PDO
+> sudo apt-get install php-mysql
+
+Il faut modifier le php init
+Changer le maximum de upload file size en 50M et décommenter l'extension extension=pdo_mysql.
+
+
 
 
